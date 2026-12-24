@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#111820">
+<title>San Andreas: City Life</title>
+<link rel="stylesheet" href="style.css">
+<script type="importmap">
+{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}
+</script>
+</head>
+<body>
+<div id="game"></div>
+<header class="hud">
+  <div class="logo">SAN ANDREAS <span>CITY LIFE</span></div>
+  <div id="message">Explore the city</div>
+  <div class="help">WASD / arrows: move · Shift: run · Space: jump · E: enter/exit car</div>
+</header>
+<div id="start" class="overlay">
+  <section class="panel">
+    <div class="eyebrow">ORIGINAL 3D OPEN-WORLD GAME</div>
+    <h1>SAN ANDREAS<br><span>CITY LIFE</span></h1>
+    <p>Walk the streets, explore the neighbourhood and take a drive.</p>
+    <button id="startBtn">START GAME</button>
+    <small>Original fan-made project. Not affiliated with Rockstar Games.</small>
+  </section>
+</div>
+<div id="pause" class="overlay hidden">
+  <section class="panel"><h2>PAUSED</h2><button id="resumeBtn">RESUME</button></section>
+</div>
+<button id="pauseBtn" aria-label="Pause">Ⅱ</button>
+<div id="mobile">
+  <div class="dpad">
+    <button data-key="w" class="up">▲</button>
+    <button data-key="a" class="left">◀</button>
+    <button data-key="s" class="down">▼</button>
+    <button data-key="d" class="right">▶</button>
+  </div>
+  <div class="actions">
+    <button data-key=" " class="jump">JUMP</button>
+    <button data-key="shift" class="run">RUN</button>
+    <button id="enterCar">ENTER / EXIT</button>
+  </div>
+</div>
+<script type="module" src="game.js"></script>
+</body>
+</html>
